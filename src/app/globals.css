@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+
+
+  /* System Neutral Scale */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #020617;
+
+  /* Semantic Brand System (Primary / Secondary) */
+  /* Primary Theme (Metro Fabricators navy/blue) */
+  --color-primary-50: #eff4fb;
+  --color-primary-100: #dfe8f7;
+  --color-primary-200: #b7cfe9;
+  --color-primary-300: #8aa7db;
+  --color-primary-400: #5e81cc;
+  --color-primary-500: #3466b8;
+  --color-primary-600: #0e245d;
+  --color-primary-700: #081c4a;
+  --color-primary-800: #061337;
+  --color-primary-900: #040f24;
+  --color-primary-950: #020812;
+
+  /* Secondary Theme (Metro Fabricators purple accent) */
+  --color-secondary-50: #f4edff;
+  --color-secondary-100: #e7d6ff;
+  --color-secondary-200: #d7b0ff;
+  --color-secondary-300: #c381ff;
+  --color-secondary-400: #a74ff5;
+  --color-secondary-500: #9442ea;
+  --color-secondary-600: #7c2acf;
+  --color-secondary-700: #5f1f9e;
+  --color-secondary-800: #42166f;
+  --color-secondary-900: #2f114c;
+  --color-secondary-950: #1a0a2d;
+
+  /* Semantic Status Colors */
+  /* Success */
+  --color-success-50: #ecfdf5;
+  --color-success-100: #d1fae5;
+  --color-success-500: #10b981;
+  --color-success-600: #059669;
+
+  /* Warning */
+  --color-warning-50: #fffbeb;
+  --color-warning-100: #fef3c7;
+  --color-warning-500: #f59e0b;
+  --color-warning-600: #d97706;
+
+  /* Danger */
+  --color-danger-50: #fff1f2;
+  --color-danger-100: #ffe4e6;
+  --color-danger-500: #f43f5e;
+  --color-danger-600: #e11d48;
+}
+
+:root {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --background: var(--color-slate-50);
+  --foreground: var(--color-slate-950);
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-slate-200);
+  }
+}
+
+/* Hide scrollbars globally but preserve scrolling functionality */
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
